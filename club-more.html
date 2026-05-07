@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-8">
+        <a href="69fc9bd6cbfeb075ed29f5e3" class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+            <iconify-icon icon="lucide:shopping-cart" class="text-white text-2xl"></iconify-icon>
+          </div>
+          <span class="text-2xl font-heading font-bold tracking-tight text-primary">more.</span>
+        </a>
+       <!-- <nav class="hidden lg:flex items-center gap-6">
+          <a href="69fca513dbe7e040593b48e0" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Our Stores</a>
+          <a href="69fca513dbe7e040593b48e4" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Brands</a>
+          <a href="69fca513dbe7e040593b48e8" class="text-sm font-bold text-primary transition-colors underline decoration-2 underline-offset-8">Club More</a>
+          <a href="69fca513dbe7e040593b48ec" class="text-sm font-medium text-foreground hover:text-primary transition-colors">About Us</a>
+        </nav>-->
+      </div>
+      <button class="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-semibold text-sm hover:opacity-90 transition-opacity">
+        Shop Online
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Club More Hero -->
+    <section class="relative py-24 bg-primary overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <iconify-icon icon="lucide:star" class="text-[400px] absolute -top-20 -right-20 text-white"></iconify-icon>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 relative z-10">
+        <div class="max-w-2xl text-white">
+          <div class="inline-flex items-center gap-2 bg-white/20 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+            <iconify-icon icon="lucide:crown"></iconify-icon> Exclusive Membership
+          </div>
+          <h1 class="text-6xl font-heading font-extrabold leading-tight mb-6">
+            More Savings, <br/>More Rewards.
+          </h1>
+          <p class="text-xl text-white/80 mb-10">
+            Join 10 Million+ members who save more every day with Club More. Earn points on every purchase and unlock exclusive member-only pricing.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button class="bg-white text-primary px-10 py-4 rounded-xl font-bold text-lg hover:shadow-2xl hover:scale-105 transition-all">
+              Join Club More
+            </button>
+            <button class="bg-primary border-2 border-white/30 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition-colors">
+              Already a Member?
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Grid -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-heading font-bold text-center mb-16">Why Join Club More?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div class="text-center space-y-4">
+            <div class="w-20 h-20 bg-secondary rounded-3xl flex items-center justify-center mx-auto mb-6">
+              <iconify-icon icon="lucide:zap" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="text-xl font-bold">Instant Rewards</h3>
+            <p class="text-muted-foreground">Earn points on every rupee spent across all More Hypermarts and Supermarkets.</p>
+          </div>
+          <div class="text-center space-y-4">
+            <div class="w-20 h-20 bg-secondary rounded-3xl flex items-center justify-center mx-auto mb-6">
+              <iconify-icon icon="lucide:tag" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="text-xl font-bold">Member-Only Prices</h3>
+            <p class="text-muted-foreground">Access exclusive discounts on 1000+ products that are not available to regular shoppers.</p>
+          </div>
+          <div class="text-center space-y-4">
+            <div class="w-20 h-20 bg-secondary rounded-3xl flex items-center justify-center mx-auto mb-6">
+              <iconify-icon icon="lucide:gift" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="text-xl font-bold">Birthday Surprises</h3>
+            <p class="text-muted-foreground">Receive special vouchers and extra points during your birthday month as a token of our love.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loyalty Tiers -->
+    <section class="py-20 bg-secondary">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl border border-border overflow-hidden flex flex-col md:flex-row shadow-sm">
+          <div class="p-12 md:w-1/2 border-b md:border-b-0 md:border-r border-border">
+            <h3 class="text-2xl font-bold mb-6">Club More</h3>
+            <ul class="space-y-4">
+              <li class="flex items-center gap-3 text-sm text-muted-foreground">
+                <iconify-icon icon="lucide:check-circle" class="text-primary"></iconify-icon> 1 Point for every ₹100 spent
+              </li>
+              <li class="flex items-center gap-3 text-sm text-muted-foreground">
+                <iconify-icon icon="lucide:check-circle" class="text-primary"></iconify-icon> Digital Bills on WhatsApp
+              </li>
+              <li class="flex items-center gap-3 text-sm text-muted-foreground">
+                <iconify-icon icon="lucide:check-circle" class="text-primary"></iconify-icon> Exclusive Flash Sales
+              </li>
+            </ul>
+          </div>
+          <div class="p-12 md:w-1/2 bg-primary/5">
+            <h3 class="text-2xl font-bold mb-6 flex items-center gap-2">Club More <span class="text-primary">Elite</span></h3>
+            <ul class="space-y-4">
+              <li class="flex items-center gap-3 text-sm font-bold">
+                <iconify-icon icon="lucide:check-circle" class="text-primary"></iconify-icon> 2x Points on every ₹100 spent
+              </li>
+              <li class="flex items-center gap-3 text-sm font-bold">
+                <iconify-icon icon="lucide:check-circle" class="text-primary"></iconify-icon> Free Home Delivery
+              </li>
+              <li class="flex items-center gap-3 text-sm font-bold">
+                <iconify-icon icon="lucide:check-circle" class="text-primary"></iconify-icon> Priority Checkout at Stores
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-foreground text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-gray-500 text-sm">&copy; 2024 More Retail Private Limited. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+</body></html>

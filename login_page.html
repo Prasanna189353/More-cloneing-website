@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-secondary flex flex-col relative font-sans">
+  <!-- Header (Simplified) -->
+  <header class="bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="69fc9bd6cbfeb075ed29f5e3" class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+          <iconify-icon icon="lucide:shopping-cart" class="text-white text-lg"></iconify-icon>
+        </div>
+        <span class="text-xl font-heading font-bold tracking-tight text-primary">more.</span>
+      </a>
+      <a href="69fc9bd6cbfeb075ed29f5e3" class="text-sm font-medium text-muted-foreground hover:text-primary flex items-center gap-1 transition-colors">
+        <iconify-icon icon="lucide:arrow-left"></iconify-icon>
+        Back to Home
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center p-4 py-12">
+    <!-- Auth Card -->
+    <div class="w-full max-w-md bg-card rounded-3xl shadow-2xl shadow-primary/5 overflow-hidden border border-border">
+      <!-- Toggle Header -->
+      <div class="p-6 pb-0">
+        <div class="flex items-center justify-center p-1 bg-secondary rounded-2xl relative">
+          <!-- Sliding Background Indicator (Visual representation) -->
+          <div class="absolute left-1 top-1 bottom-1 w-[calc(50%-4px)] bg-background rounded-xl shadow-sm transition-all duration-300" id="toggle-indicator"></div>
+          
+          <button class="relative z-10 flex-1 py-3 text-sm font-bold text-foreground transition-colors" id="login-tab">
+            Login
+          </button>
+          <button class="relative z-10 flex-1 py-3 text-sm font-bold text-muted-foreground transition-colors" id="signup-tab">
+            Sign Up
+          </button>
+        </div>
+      </div>
+
+      <div class="p-8 pt-6 space-y-6">
+        <div class="text-center space-y-2">
+          <h1 class="text-2xl font-heading font-bold text-foreground" id="auth-title">Welcome Back!</h1>
+          <p class="text-sm text-muted-foreground" id="auth-subtitle">Enter your details to access your account</p>
+        </div>
+
+        <!-- Social Login -->
+        <div class="grid grid-cols-2 gap-4">
+          <button class="flex items-center justify-center gap-2 py-3 px-4 bg-background border border-border rounded-xl hover:bg-secondary transition-colors text-sm font-semibold">
+            <iconify-icon icon="lucide:globe" class="text-primary"></iconify-icon>
+            Google
+          </button>
+          <button class="flex items-center justify-center gap-2 py-3 px-4 bg-background border border-border rounded-xl hover:bg-secondary transition-colors text-sm font-semibold">
+            <iconify-icon icon="lucide:facebook" class="text-[#1877F2]"></iconify-icon>
+            Facebook
+          </button>
+        </div>
+
+        <div class="relative flex items-center justify-center">
+          <div class="absolute inset-0 flex items-center">
+            <div class="w-full border-t border-border"></div>
+          </div>
+          <span class="relative bg-card px-4 text-xs text-muted-foreground uppercase tracking-widest">Or with email</span>
+        </div>
+
+        <!-- Form -->
+        <form class="space-y-4">
+          <div class="space-y-2">
+            <label class="text-xs font-bold text-muted-foreground uppercase tracking-wider">Email Address</label>
+            <div class="relative">
+              <iconify-icon icon="lucide:mail" class="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground"></iconify-icon>
+              <input type="email" placeholder="name@example.com" class="w-full pl-11 pr-4 py-3 bg-secondary border-none rounded-xl focus:ring-2 focus:ring-primary/20 focus:bg-background transition-all outline-none text-sm">
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-bold text-muted-foreground uppercase tracking-wider">Password</label>
+              <a href="#" class="text-xs font-bold text-primary hover:underline">Forgot?</a>
+            </div>
+            <div class="relative">
+              <iconify-icon icon="lucide:lock" class="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground"></iconify-icon>
+              <input type="password" placeholder="••••••••" class="w-full pl-11 pr-12 py-3 bg-secondary border-none rounded-xl focus:ring-2 focus:ring-primary/20 focus:bg-background transition-all outline-none text-sm">
+              <button type="button" class="absolute right-4 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground">
+                <iconify-icon icon="lucide:eye"></iconify-icon>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 pt-2">
+            <input type="checkbox" id="remember" class="w-4 h-4 rounded border-border text-primary focus:ring-primary">
+            <label for="remember" class="text-xs text-muted-foreground">Keep me logged in</label>
+          </div>
+
+          <button type="submit" class="w-full bg-primary text-white py-4 rounded-xl font-bold hover:shadow-lg hover:shadow-primary/20 transition-all active:scale-95 flex items-center justify-center gap-2">
+            Sign In
+            <iconify-icon icon="lucide:log-in"></iconify-icon>
+          </button>
+        </form>
+
+        <p class="text-center text-sm text-muted-foreground">
+          Don't have an account? 
+          <button class="text-primary font-bold hover:underline" id="signup-link">Create one</button>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer (Simplified) -->
+  <footer class="py-8 text-center">
+    <p class="text-xs text-muted-foreground">&copy; 2024 More Retail Private Limited. All rights reserved.</p>
+  </footer>
+
+  <!-- Interactive Script for Toggle -->
+  <script>
+    const loginTab = document.getElementById('login-tab');
+    const signupTab = document.getElementById('signup-tab');
+    const indicator = document.getElementById('toggle-indicator');
+    const title = document.getElementById('auth-title');
+    const subtitle = document.getElementById('auth-subtitle');
+    const signupLink = document.getElementById('signup-link');
+
+    function setSignup() {
+      indicator.style.left = 'calc(50% + 1px)';
+      signupTab.classList.replace('text-muted-foreground', 'text-foreground');
+      loginTab.classList.replace('text-foreground', 'text-muted-foreground');
+      title.innerText = 'Create Account';
+      subtitle.innerText = 'Join Club More for exclusive benefits';
+      signupLink.parentElement.innerHTML = 'Already have an account? <button class="text-primary font-bold hover:underline" onclick="setLogin()">Sign In</button>';
+    }
+
+    function setLogin() {
+      indicator.style.left = '4px';
+      loginTab.classList.replace('text-muted-foreground', 'text-foreground');
+      signupTab.classList.replace('text-foreground', 'text-muted-foreground');
+      title.innerText = 'Welcome Back!';
+      subtitle.innerText = 'Enter your details to access your account';
+      signupLink.parentElement.innerHTML = "Don't have an account? <button class=\"text-primary font-bold hover:underline\" id=\"signup-link\" onclick=\"setSignup()\">Create one</button>";
+    }
+
+    loginTab.addEventListener('click', setLogin);
+    signupTab.addEventListener('click', setSignup);
+  </script>
+</div>
+</body></html>

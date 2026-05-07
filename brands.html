@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-8">
+        <a href="69fc9bd6cbfeb075ed29f5e3" class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+            <iconify-icon icon="lucide:shopping-cart" class="text-white text-2xl"></iconify-icon>
+          </div>
+          <span class="text-2xl font-heading font-bold tracking-tight text-primary">more.</span>
+        </a>
+       <!--<nav class="hidden lg:flex items-center gap-6">
+          <a href="69fca513dbe7e040593b48e0" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Our Stores</a>
+          <a href="69fca513dbe7e040593b48e4" class="text-sm font-bold text-primary transition-colors underline decoration-2 underline-offset-8">Brands</a>
+          <a href="69fca513dbe7e040593b48e8" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Club More</a>
+          <a href="69fca513dbe7e040593b48ec" class="text-sm font-medium text-foreground hover:text-primary transition-colors">About Us</a>
+        </nav>-->
+      </div>
+      <button class="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-semibold text-sm hover:opacity-90 transition-opacity">
+        Shop Online
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Brands Hero -->
+    <section class="py-20 bg-secondary border-b border-border">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <h1 class="text-5xl font-heading font-extrabold mb-6">Our <span class="text-primary">Brands</span></h1>
+        <p class="text-xl text-muted-foreground max-w-2xl mx-auto">
+          From daily essentials to premium delights, explore our range of private labels crafted for quality and value.
+        </p>
+      </div>
+    </section>
+
+    <!-- Brands Grid -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Brand Card 1 -->
+          <div class="group bg-white rounded-3xl border border-border overflow-hidden hover:shadow-xl transition-all">
+            <div class="aspect-video bg-muted flex items-center justify-center p-8 group-hover:bg-primary/5 transition-colors">
+              <span class="text-4xl font-black text-primary italic">SELECT</span>
+            </div>
+            <div class="p-8">
+              <h2 class="text-2xl font-bold mb-3">More Select</h2>
+              <p class="text-muted-foreground mb-6">Premium quality grocery staples and food products sourced from the finest origins.</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Pulses</span>
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Rice</span>
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Spices</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Card 2 -->
+          <div class="group bg-white rounded-3xl border border-border overflow-hidden hover:shadow-xl transition-all">
+            <div class="aspect-video bg-muted flex items-center justify-center p-8 group-hover:bg-primary/5 transition-colors">
+               <div class="flex flex-col items-center">
+                  <iconify-icon icon="lucide:heart" class="text-5xl text-primary mb-2"></iconify-icon>
+                  <span class="text-2xl font-bold">GULLIVER</span>
+               </div>
+            </div>
+            <div class="p-8">
+              <h2 class="text-2xl font-bold mb-3">Gulliver</h2>
+              <p class="text-muted-foreground mb-6">Trusted household and personal care products designed for your family's daily needs.</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Cleaning</span>
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Hygiene</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Card 3 -->
+          <div class="group bg-white rounded-3xl border border-border overflow-hidden hover:shadow-xl transition-all">
+            <div class="aspect-video bg-muted flex items-center justify-center p-8 group-hover:bg-primary/5 transition-colors">
+               <span class="text-4xl font-heading font-bold text-foreground">Blue <span class="text-primary">Earth</span></span>
+            </div>
+            <div class="p-8">
+              <h2 class="text-2xl font-bold mb-3">Blue Earth</h2>
+              <p class="text-muted-foreground mb-6">Eco-friendly and sustainable lifestyle choices for the conscious consumer.</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Organic</span>
+                <span class="px-3 py-1 bg-secondary text-[10px] font-bold uppercase rounded-full">Natural</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-foreground text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-gray-500 text-sm">&copy; 2024 More Retail Private Limited. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+</body></html>

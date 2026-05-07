@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <a href="69fc9bd6cbfeb075ed29f5e3" class="p-2 hover:bg-secondary rounded-full transition-colors">
+          <iconify-icon icon="lucide:arrow-left" class="text-xl text-foreground"></iconify-icon>
+        </a>
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+            <iconify-icon icon="lucide:shopping-cart" class="text-white text-lg"></iconify-icon>
+          </div>
+          <span class="text-xl font-heading font-bold tracking-tight text-primary">more. shop</span>
+        </div>
+      </div>
+      
+      <div class="flex-1 max-w-md mx-8 hidden md:block">
+        <div class="relative">
+          <iconify-icon icon="lucide:search" class="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground"></iconify-icon>
+          <input type="text" placeholder="Search for groceries..." class="w-full pl-10 pr-4 py-2 bg-secondary border-none rounded-full text-sm focus:ring-2 focus:ring-primary/20">
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <button class="relative p-2 hover:bg-secondary rounded-full">
+          <iconify-icon icon="lucide:shopping-cart" class="text-2xl text-foreground"></iconify-icon>
+          <span class="absolute top-0 right-0 w-5 h-5 bg-primary text-white text-[10px] font-bold rounded-full flex items-center justify-center border-2 border-background">0</span>
+        </button>
+        <a href="login_page.html">
+        <button class="hidden sm:flex items-center gap-2 font-semibold text-sm">
+          <iconify-icon icon="lucide:user" class="text-xl"></iconify-icon>
+          Login
+        </button></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-4 py-8">
+    <div class="flex flex-col lg:flex-row gap-8">
+      <!-- Sidebar Filters -->
+      <aside class="w-full lg:w-64 space-y-8">
+        <div>
+          <h3 class="font-heading font-bold text-lg mb-4">Categories</h3>
+          <ul class="space-y-2">
+            <li><button class="w-full text-left px-4 py-2 rounded-lg bg-primary text-white font-medium">All Products</button></li>
+            <li><button class="w-full text-left px-4 py-2 rounded-lg hover:bg-secondary transition-colors">Fruits & Vegetables</button></li>
+            <li><button class="w-full text-left px-4 py-2 rounded-lg hover:bg-secondary transition-colors">Dairy & Bakery</button></li>
+            <li><button class="w-full text-left px-4 py-2 rounded-lg hover:bg-secondary transition-colors">Staples & Grocery</button></li>
+            <li><button class="w-full text-left px-4 py-2 rounded-lg hover:bg-secondary transition-colors">Personal Care</button></li>
+            <li><button class="w-full text-left px-4 py-2 rounded-lg hover:bg-secondary transition-colors">Home Needs</button></li>
+          </ul>
+        </div>
+        
+        <div class="p-6 bg-primary/5 rounded-2xl border border-primary/10">
+          <h4 class="font-bold text-primary mb-2">Club More Deals</h4>
+          <p class="text-xs text-muted-foreground mb-4">Save up to 20% extra on these items with your membership.</p>
+          <button class="text-xs font-bold text-primary hover:underline">Join Club More &rarr;</button>
+        </div>
+      </aside>
+
+      <!-- Product Grid -->
+      <div class="flex-1">
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="text-2xl font-heading font-bold">Featured Products</h2>
+          <div class="flex items-center gap-2 text-sm text-muted-foreground">
+            <span>Sort by:</span>
+            <select class="bg-transparent border-none font-semibold text-foreground focus:ring-0 cursor-pointer">
+              <option>Popularity</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Product Card -->
+          <div class="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-xl hover:shadow-primary/5 transition-all">
+            <div class="relative aspect-video overflow-hidden bg-muted">
+              <img src="https://uxmagic.blob.core.windows.net/public/agent-images/grocery-grid-1-1778168244726-jo70l9nnln.png" alt="Fresh Produce" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2 py-1 rounded">20% OFF</span>
+            </div>
+            <div class="p-4 space-y-3">
+              <div>
+                <p class="text-[10px] text-primary font-bold uppercase tracking-wider">Fresh Fruits</p>
+                <h3 class="font-bold text-foreground">Premium Red Apples (1kg)</h3>
+              </div>
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-lg font-bold">₹149</span>
+                  <span class="text-xs text-muted-foreground line-through ml-2">₹180</span>
+                </div>
+                <button class="w-10 h-10 bg-secondary hover:bg-primary hover:text-white rounded-full flex items-center justify-center transition-colors">
+                  <iconify-icon icon="lucide:plus" class="text-xl"></iconify-icon>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Repeat Product Card with different dummy data -->
+          <div class="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-xl hover:shadow-primary/5 transition-all">
+            <div class="relative aspect-video overflow-hidden bg-muted">
+              <img src="https://uxmagic.blob.core.windows.net/public/agent-images/grocery-items-animation-1778166183506-qedigo2vvl.png" alt="Milk" class="w-full h-full object-contain p-4 group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="p-4 space-y-3">
+              <div>
+                <p class="text-[10px] text-primary font-bold uppercase tracking-wider">Dairy</p>
+                <h3 class="font-bold text-foreground">Fresh Whole Milk (500ml)</h3>
+              </div>
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-lg font-bold">₹35</span>
+                </div>
+                <button class="w-10 h-10 bg-secondary hover:bg-primary hover:text-white rounded-full flex items-center justify-center transition-colors">
+                  <iconify-icon icon="lucide:plus" class="text-xl"></iconify-icon>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="group bg-card rounded-2xl border border-border overflow-hidden hover:shadow-xl hover:shadow-primary/5 transition-all">
+            <div class="relative aspect-video overflow-hidden bg-muted flex items-center justify-center">
+              <iconify-icon icon="lucide:flame" class="text-6xl text-primary/20"></iconify-icon>
+            </div>
+            <div class="p-4 space-y-3">
+              <div>
+                <p class="text-[10px] text-primary font-bold uppercase tracking-wider">Bakery</p>
+                <h3 class="font-bold text-foreground">Multigrain Bread (400g)</h3>
+              </div>
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-lg font-bold">₹55</span>
+                  <span class="text-xs text-muted-foreground line-through ml-2">₹65</span>
+                </div>
+                <button class="w-10 h-10 bg-secondary hover:bg-primary hover:text-white rounded-full flex items-center justify-center transition-colors">
+                  <iconify-icon icon="lucide:plus" class="text-xl"></iconify-icon>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Load More -->
+        <div class="mt-12 text-center">
+          <button class="px-8 py-3 rounded-full border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">
+            Load More Products
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Cart Trigger -->
+  <div class="md:hidden fixed bottom-6 right-6 z-50">
+    <button class="w-16 h-16 bg-primary rounded-full shadow-2xl shadow-primary/40 flex items-center justify-center text-white active:scale-90 transition-transform">
+      <iconify-icon icon="lucide:shopping-cart" class="text-2xl"></iconify-icon>
+      <span class="absolute top-0 right-0 w-6 h-6 bg-foreground text-white text-xs font-bold rounded-full flex items-center justify-center border-2 border-primary">0</span>
+    </button>
+  </div>
+</div>
+</body></html>

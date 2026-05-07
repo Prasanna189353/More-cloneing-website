@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>More Super-Market </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <div class="flex items-center gap-8">
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+            <iconify-icon icon="lucide:shopping-cart" class="text-white text-2xl"></iconify-icon>
+          </div>
+          <span class="text-2xl font-heading font-bold tracking-tight text-primary">more.</span>
+        </div>
+        
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-6">
+          <a href="our-stores.html" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Our Stores</a>
+          <a href="brands.html" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Brands</a>
+          <a href="club-more.html" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Club More</a>
+          <a href="about-us.html" class="text-sm font-medium text-foreground hover:text-primary transition-colors">About Us</a>
+        </nav>
+      </div>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-4">
+        <div class="hidden md:flex items-center bg-secondary px-4 py-2 rounded-full border border-border">
+          <iconify-icon icon="lucide:map-pin" class="text-primary mr-2"></iconify-icon>
+         <!--- <span class="text-sm text-muted-foreground">Select Location</span>-->
+          
+
+  <div class="location-container">
+
+    <label>Select Location</label>
+
+    <select>
+
+      <option>Select City</option>
+
+      <!-- Karnataka -->
+      <option>Bangalore, Karnataka</option>
+      <option>Mysore, Karnataka</option>
+
+      <!-- Telangana -->
+      <option>Hyderabad, Telangana</option>
+      <option>Warangal, Telangana</option>
+
+      <!-- Tamil Nadu -->
+      <option>Chennai, Tamil Nadu</option>
+      <option>Coimbatore, Tamil Nadu</option>
+
+      <!-- Maharashtra -->
+      <option>Mumbai, Maharashtra</option>
+      <option>Pune, Maharashtra</option>
+
+      <!-- Delhi -->
+      <option>New Delhi, Delhi</option>
+
+      <!-- Andhra Pradesh -->
+      <option>Vijayawada, Andhra Pradesh</option>
+      <option>Visakhapatnam, Andhra Pradesh</option>
+
+      <!-- Kerala -->
+      <option>Kochi, Kerala</option>
+      <option>Trivandrum, Kerala</option>
+
+    </select>
+
+  </div>
+
+</body>
+</html>
+          <iconify-icon icon="lucide:chevron-down" class="ml-2 text-xs"></iconify-icon>
+        </div>
+        <button class="p-2 hover:bg-secondary rounded-full">
+          <iconify-icon icon="lucide:search" class="text-xl text-foreground"></iconify-icon>
+        </button>
+        <a href="shop_online.html">
+        <button class="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-semibold text-sm hover:opacity-90 transition-opacity" href="shop_online.html">
+          Shop Online
+        </button></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Slider Section -->
+    <section class="relative w-full h-[500px] overflow-hidden bg-muted">
+      <img src="https://uxmagic.blob.core.windows.net/public/agent-images/hero-banner-1778162658043-b5t2mjy3ela.png" alt="Fresh Groceries" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex items-center">
+        <div class="max-w-7xl mx-auto px-4 w-full">
+          <div class="max-w-xl space-y-6">
+            <span class="inline-block bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Freshness Guaranteed</span>
+            <h1 class="text-5xl md:text-6xl font-heading font-extrabold text-white leading-tight">
+              Quality you trust, <br/><span class="text-primary">Freshness</span> you love.
+            </h1>
+            <p class="text-lg text-white/90 max-w-md">
+              Discover a wide range of fresh produce, grocery staples, and household essentials at your nearest More store.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-4">
+              <button class="bg-primary text-white px-8 py-4 rounded-full font-bold hover:scale-105 transition-transform flex items-center gap-2">
+                Find a Store <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+              </button>
+              <a href="view-offers.html">
+              <button class="bg-white text-foreground px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition-colors">
+                View Offers
+              </button></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slider Indicators -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3">
+        <div class="w-3 h-3 rounded-full bg-primary"></div>
+        <div class="w-3 h-3 rounded-full bg-white/50"></div>
+        <div class="w-3 h-3 rounded-full bg-white/50"></div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-16 bg-background">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-end justify-between mb-10">
+          <div>
+            <h2 class="text-3xl font-heading font-bold text-foreground">Shop by Category</h2>
+            <p class="text-muted-foreground mt-2">Everything you need, all in one place.</p>
+          </div>
+          <a href="#" class="text-primary font-semibold flex items-center gap-1 hover:underline">
+            View All <iconify-icon icon="lucide:chevron-right"></iconify-icon>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+          <!-- Category Card -->
+          <div class="group cursor-pointer text-center">
+            <div class="aspect-square bg-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors border border-transparent group-hover:border-primary/20">
+              <iconify-icon icon="lucide:apple" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="font-semibold text-foreground">Fruits & Veg</h3>
+          </div>
+          <div class="group cursor-pointer text-center">
+            <div class="aspect-square bg-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors border border-transparent group-hover:border-primary/20">
+              <iconify-icon icon="lucide:flame" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="font-semibold text-foreground">Bakery</h3>
+          </div>
+          <div class="group cursor-pointer text-center">
+            <div class="aspect-square bg-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors border border-transparent group-hover:border-primary/20">
+              <iconify-icon icon="lucide:zap" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="font-semibold text-foreground">Beverages</h3>
+          </div>
+          <div class="group cursor-pointer text-center">
+            <div class="aspect-square bg-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors border border-transparent group-hover:border-primary/20">
+              <iconify-icon icon="lucide:heart" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="font-semibold text-foreground">Personal Care</h3>
+          </div>
+          <div class="group cursor-pointer text-center">
+            <div class="aspect-square bg-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors border border-transparent group-hover:border-primary/20">
+              <iconify-icon icon="lucide:house" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="font-semibold text-foreground">Household</h3>
+          </div>
+          <div class="group cursor-pointer text-center">
+            <div class="aspect-square bg-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:bg-primary/5 transition-colors border border-transparent group-hover:border-primary/20">
+              <iconify-icon icon="lucide:layers" class="text-4xl text-primary"></iconify-icon>
+            </div>
+            <h3 class="font-semibold text-foreground">Grocery</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Locator Promo -->
+    <section class="py-16 bg-secondary">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
+          <div class="p-8 lg:p-16 lg:w-1/2 space-y-6">
+            <h2 class="text-4xl font-heading font-bold text-foreground leading-tight">Visit your nearest <br/><span class="text-primary">More Store</span> today!</h2>
+            <p class="text-muted-foreground text-lg">
+              Experience the best in retail with over 600+ stores across India. Fresh food, great prices, and friendly service.
+            </p>
+            <div class="flex flex-col gap-4">
+              <div class="flex items-center gap-4 p-4 rounded-xl bg-secondary border border-border">
+                <iconify-icon icon="lucide:map-pin" class="text-2xl text-primary"></iconify-icon>
+                <div>
+                  <p class="font-bold">600+ Locations</p>
+                  <p class="text-sm text-muted-foreground">Find a store in your city</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 p-4 rounded-xl bg-secondary border border-border">
+                <iconify-icon icon="lucide:clock" class="text-2xl text-primary"></iconify-icon>
+                <div>
+                  <p class="font-bold">Open Daily</p>
+                  <p class="text-sm text-muted-foreground">7:00 AM - 10:00 PM</p>
+                </div>
+              </div>
+            </div>
+            <button class="w-full bg-primary text-white py-4 rounded-xl font-bold hover:shadow-lg transition-shadow">
+              Locate Stores
+            </button>
+          </div>
+          <div class="lg:w-1/2 bg-muted relative min-h-[300px]">
+             <!-- Map Placeholder Visualization -->
+             <div class="absolute inset-0 bg-primary/5 flex items-center justify-center">
+                <iconify-icon icon="lucide:map" class="text-8xl text-primary/20"></iconify-icon>
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Club More Section -->
+    <section class="py-20 bg-primary text-white">
+      <div class="max-w-7xl mx-auto px-4 text-center space-y-8">
+        <iconify-icon icon="lucide:star" class="text-6xl text-white/30"></iconify-icon>
+        <h2 class="text-4xl md:text-5xl font-heading font-extrabold">Join Club More</h2>
+        <p class="text-xl text-white/80 max-w-2xl mx-auto">
+          Get exclusive discounts, earn points on every purchase, and enjoy members-only benefits. Savings are just a click away.
+        </p>
+        <div class="flex justify-center gap-4">
+          <a href="sign_up_now.html">
+          <button class="bg-white text-primary px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform">
+            Sign Up Now
+          </button></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-foreground text-white pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <div class="space-y-6">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+              <iconify-icon icon="lucide:shopping-cart" class="text-white text-lg"></iconify-icon>
+            </div>
+            <span class="text-xl font-heading font-bold tracking-tight">more.</span>
+          </div>
+          <p class="text-gray-400">
+            India's leading retail chain offering a wide range of products across food, grocery, and household.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary transition-colors">
+              <iconify-icon icon="lucide:facebook"></iconify-icon>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary transition-colors">
+              <iconify-icon icon="lucide:instagram"></iconify-icon>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-primary hover:border-primary transition-colors">
+              <iconify-icon icon="lucide:twitter"></iconify-icon>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="font-bold mb-6">Quick Links</h4>
+          <ul class="space-y-4 text-gray-400">
+            <li><a href="#" class="hover:text-primary">Our Stores</a></li>
+            <li><a href="#" class="hover:text-primary">Offers</a></li>
+            <li><a href="#" class="hover:text-primary">Club More</a></li>
+            <li><a href="#" class="hover:text-primary">CSR</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold mb-6">Support</h4>
+          <ul class="space-y-4 text-gray-400">
+            <li><a href="#" class="hover:text-primary">Customer Care</a></li>
+            <li><a href="#" class="hover:text-primary">Contact Us</a></li>
+            <li><a href="#" class="hover:text-primary">Feedback</a></li>
+            <li><a href="#" class="hover:text-primary">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold mb-6">Newsletter</h4>
+          <p class="text-gray-400 mb-4">Subscribe for latest deals and updates.</p>
+          <div class="flex gap-2">
+            <input type="email" placeholder="Your email" class="bg-gray-800 border-none rounded-lg px-4 py-2 flex-1 focus:ring-1 focus:ring-primary">
+            <button class="bg-primary px-4 py-2 rounded-lg font-bold">Join</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+        <p>&copy; 2024 More Retail Private Limited. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white">Privacy Policy</a>
+          <a href="#" class="hover:text-white">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <div class="lg:hidden sticky bottom-0 left-0 right-0 bg-background border-t border-border px-6 py-3 flex justify-between items-center z-50">
+    <button class="flex flex-col items-center gap-1 text-primary">
+      <iconify-icon icon="lucide:house" class="text-xl"></iconify-icon>
+      <span class="text-[10px] font-bold">Home</span>
+    </button>
+    <button class="flex flex-col items-center gap-1 text-muted-foreground">
+      <iconify-icon icon="lucide:map-pin" class="text-xl"></iconify-icon>
+      <span class="text-[10px] font-bold">Stores</span>
+    </button>
+    <button class="flex flex-col items-center gap-1 text-muted-foreground">
+      <iconify-icon icon="lucide:tag" class="text-xl"></iconify-icon>
+      <span class="text-[10px] font-bold">Offers</span>
+    </button>
+    <button class="flex flex-col items-center gap-1 text-muted-foreground">
+      <iconify-icon icon="lucide:user" class="text-xl"></iconify-icon>
+      <span class="text-[10px] font-bold">Profile</span>
+    </button>
+  </div>
+</div>
+</body></html>

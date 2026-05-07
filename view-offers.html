@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <a href="69fc9bd6cbfeb075ed29f5e3" class="p-2 hover:bg-secondary rounded-full transition-colors">
+          <iconify-icon icon="lucide:arrow-left" class="text-xl text-foreground"></iconify-icon>
+        </a>
+        <h1 class="text-xl font-heading font-bold tracking-tight text-primary">Exclusive Offers</h1>
+      </div>
+      <div class="flex items-center gap-4">
+        <button class="bg-primary text-white px-4 py-2 rounded-full text-xs font-bold flex items-center gap-2">
+          <iconify-icon icon="lucide:star"></iconify-icon>
+          Join Club More
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-4 py-10">
+    <!-- Hero Offer -->
+    <div class="relative rounded-3xl overflow-hidden bg-primary text-white p-8 md:p-16 mb-12">
+      <div class="relative z-10 max-w-xl space-y-6">
+        <span class="inline-block bg-white/20 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Mega Sale</span>
+        <h2 class="text-4xl md:text-5xl font-heading font-extrabold leading-tight">Up to 50% Off <br/>on Daily Staples!</h2>
+        <p class="text-white/80 text-lg">Stock up your pantry with our best prices ever on rice, pulses, oils, and more. Limited time offer.</p>
+        <button class="bg-white text-primary px-8 py-3 rounded-full font-bold hover:scale-105 transition-transform">Shop the Sale</button>
+      </div>
+      <!-- Abstract shapes for animation -->
+      <div class="absolute top-0 right-0 w-1/2 h-full opacity-20 pointer-events-none">
+        <iconify-icon icon="lucide:shopping-bag" class="text-[300px] absolute -top-10 -right-10 rotate-12"></iconify-icon>
+      </div>
+    </div>
+
+    <!-- Offers Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Offer Card 1 -->
+      <div class="group relative bg-card rounded-2xl border border-border p-6 hover:border-primary/30 transition-all overflow-hidden">
+        <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary/10 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+        <div class="relative z-10 space-y-4">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+            <iconify-icon icon="lucide:zap" class="text-2xl text-primary"></iconify-icon>
+          </div>
+          <h3 class="text-xl font-bold">Buy 1 Get 1 Free</h3>
+          <p class="text-muted-foreground">On all local bakery items and freshly baked breads. Every weekend.</p>
+          <div class="pt-4 flex items-center justify-between">
+            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/5 rounded">WEEKEND ONLY</span>
+            <button class="text-primary font-bold hover:underline flex items-center gap-1">View Items <iconify-icon icon="lucide:chevron-right"></iconify-icon></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer Card 2 -->
+      <div class="group relative bg-card rounded-2xl border border-border p-6 hover:border-primary/30 transition-all overflow-hidden">
+        <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary/10 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+        <div class="relative z-10 space-y-4">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+            <iconify-icon icon="lucide:credit-card" class="text-2xl text-primary"></iconify-icon>
+          </div>
+          <h3 class="text-xl font-bold">₹100 Cashback</h3>
+          <p class="text-muted-foreground">On your first order above ₹999 using More Wallet or any UPI app.</p>
+          <div class="pt-4 flex items-center justify-between">
+            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/5 rounded">NEW USERS</span>
+            <button class="text-primary font-bold hover:underline flex items-center gap-1">Claim Offer <iconify-icon icon="lucide:chevron-right"></iconify-icon></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer Card 3 -->
+      <div class="group relative bg-card rounded-2xl border border-border p-6 hover:border-primary/30 transition-all overflow-hidden">
+        <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary/10 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+        <div class="relative z-10 space-y-4">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
+            <iconify-icon icon="lucide:heart" class="text-2xl text-primary"></iconify-icon>
+          </div>
+          <h3 class="text-xl font-bold">Personal Care Fest</h3>
+          <p class="text-muted-foreground">Flat 25% off on top brands like Dove, Nivea, and Pears. Only this week.</p>
+          <div class="pt-4 flex items-center justify-between">
+            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/5 rounded">EXPIRES IN 2 DAYS</span>
+            <button class="text-primary font-bold hover:underline flex items-center gap-1">Shop Now <iconify-icon icon="lucide:chevron-right"></iconify-icon></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Newsletter Section -->
+  <section class="bg-secondary py-16 mt-20">
+    <div class="max-w-4xl mx-auto px-4 text-center space-y-6">
+      <h2 class="text-3xl font-heading font-bold">Never miss a deal!</h2>
+      <p class="text-muted-foreground">Subscribe to our newsletter and get exclusive offers delivered straight to your inbox.</p>
+      <div class="flex max-w-md mx-auto gap-2">
+        <input type="email" placeholder="Enter your email" class="flex-1 px-6 py-3 rounded-full border border-border focus:ring-2 focus:ring-primary/20 outline-none">
+        <button class="bg-primary text-white px-8 py-3 rounded-full font-bold hover:shadow-lg transition-shadow">Subscribe</button>
+      </div>
+    </div>
+  </section>
+</div>
+</body></html>

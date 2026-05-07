@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+      }
+      :root { --secondary: #F7FAFC;
+        --card: #FFFFFF;
+        --primary-foreground: #FFFFFF;
+        --background: #FFFFFF;
+        --ring: #E31E24;
+        --primary: #E31E24;
+        --radius: 0.5rem;
+        --foreground: #1A202C;
+        --border: #E2E8F0; }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-background border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-8">
+        <a href="69fc9bd6cbfeb075ed29f5e3" class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+            <iconify-icon icon="lucide:shopping-cart" class="text-white text-2xl"></iconify-icon>
+          </div>
+          <span class="text-2xl font-heading font-bold tracking-tight text-primary">more.</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-6">
+          <a href="69fca513dbe7e040593b480" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Our Stores</a>
+          <a href="69fca513dbe7e040593b48e4" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Brands</a>
+          <a href="69fca513dbe7e040593b48e8" class="text-sm font-medium text-foreground hover:text-primary transition-colors">Club More</a>
+          <a href="69fca513dbe7e040593b48ec" class="text-sm font-bold text-primary transition-colors underline decoration-2 underline-offset-8">About Us</a>
+        </nav>
+      </div>
+      <button class="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-semibold text-sm hover:opacity-90 transition-opacity">
+        Shop Online
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Corporate Hero -->
+    <section class="py-24 bg-foreground text-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 relative z-10">
+        <div class="max-w-3xl">
+          <h1 class="text-6xl font-heading font-extrabold mb-8 leading-tight">Empowering India's <br/><span class="text-primary">Freshness</span> Journey.</h1>
+          <p class="text-xl text-gray-400">
+            More Retail is one of India's leading omni-channel retailers. With a mission to be the first choice for food and grocery, we bring quality and value to millions of households.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-primary">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-white text-center">
+          <div>
+            <div class="text-4xl font-bold mb-2">600+</div>
+            <div class="text-sm text-white/70 uppercase tracking-widest font-bold">Stores</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold mb-2">30+</div>
+            <div class="text-sm text-white/70 uppercase tracking-widest font-bold">Cities</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold mb-2">10M+</div>
+            <div class="text-sm text-white/70 uppercase tracking-widest font-bold">Club Members</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold mb-2">15k+</div>
+            <div class="text-sm text-white/70 uppercase tracking-widest font-bold">Employees</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+          <div class="space-y-6">
+            <div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center">
+              <iconify-icon icon="lucide:eye" class="text-3xl text-primary"></iconify-icon>
+            </div>
+            <h2 class="text-3xl font-bold">Our Vision</h2>
+            <p class="text-lg text-muted-foreground leading-relaxed">
+              To be the most trusted and preferred retailer for our customers, providing them with the freshest products and an exceptional shopping experience every time they visit us.
+            </p>
+          </div>
+          <div class="space-y-6">
+            <div class="w-16 h-16 bg-secondary rounded-2xl flex items-center justify-center">
+              <iconify-icon icon="lucide:target" class="text-3xl text-primary"></iconify-icon>
+            </div>
+            <h2 class="text-3xl font-bold">Our Mission</h2>
+            <p class="text-lg text-muted-foreground leading-relaxed">
+              To consistently deliver high-quality food and grocery products at competitive prices, while fostering a culture of innovation, integrity, and customer-centricity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership/Values -->
+    <section class="py-20 bg-secondary">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-16">Our Core Values</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="bg-white p-8 rounded-3xl shadow-sm border border-border text-center">
+            <iconify-icon icon="lucide:heart" class="text-4xl text-primary mb-4"></iconify-icon>
+            <h3 class="font-bold mb-2">Customer First</h3>
+            <p class="text-sm text-muted-foreground">Everything we do starts with the customer's needs and happiness.</p>
+          </div>
+          <div class="bg-white p-8 rounded-3xl shadow-sm border border-border text-center">
+            <iconify-icon icon="lucide:shield-check" class="text-4xl text-primary mb-4"></iconify-icon>
+            <h3 class="font-bold mb-2">Integrity</h3>
+            <p class="text-sm text-muted-foreground">We maintain the highest standards of honesty and transparency.</p>
+          </div>
+          <div class="bg-white p-8 rounded-3xl shadow-sm border border-border text-center">
+            <iconify-icon icon="lucide:zap" class="text-4xl text-primary mb-4"></iconify-icon>
+            <h3 class="font-bold mb-2">Agility</h3>
+            <p class="text-sm text-muted-foreground">Responding quickly to changing market needs and customer trends.</p>
+          </div>
+          <div class="bg-white p-8 rounded-3xl shadow-sm border border-border text-center">
+            <iconify-icon icon="lucide:users" class="text-4xl text-primary mb-4"></iconify-icon>
+            <h3 class="font-bold mb-2">Teamwork</h3>
+            <p class="text-sm text-muted-foreground">Collaborating across functions to achieve shared goals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-foreground text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-gray-500 text-sm">&copy; 2024 More Retail Private Limited. All rights reserved.</p>
+    </div>
+  </footer>
+</div>
+</body></html>
